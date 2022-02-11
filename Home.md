@@ -5,3 +5,5 @@ List of known supported PDF readers:
 - Firefox
 - Foxit Reader
 - Edge
+
+It's good enough for my accountant.
